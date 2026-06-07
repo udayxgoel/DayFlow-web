@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>DayFlow - AI-Powered Daily Planner App for Android</title>
+    <meta
+      name="description"
+      content="DayFlow turns your tasks, priorities, and available hours into a clear, optimized daily schedule. Download the free Android APK today to plan your day with AI."
+    />
+    <meta
+      name="keywords"
+      content="DayFlow, daily planner, AI schedule optimizer, Android APK, task scheduler, productivity app"
+    />
+    <meta name="author" content="DayFlow team" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta
+      property="og:title"
+      content="DayFlow - AI-Powered Daily Planner App for Android"
+    />
+    <meta
+      property="og:description"
+      content="Get an optimized daily schedule from your tasks, priorities, and available hours using AI. Free APK download."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dayflow.vercel.app" />
+
+    <!-- Stylesheets -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="header" id="header">
+      <div class="container">
+        <nav class="nav">
+          <!-- Logo and Brand Name -->
+          <a href="#" class="logo" aria-label="DayFlow Home">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <!-- Calendar Body Outline (Primary Blue) -->
+              <rect
+                x="3"
+                y="5"
+                width="18"
+                height="15"
+                rx="2"
+                ry="2"
+                stroke="#2563EB"
+                stroke-width="2"
+                fill="none"
+              />
+              <!-- Top Calendar Binder Rings (Light Blue Accent) -->
+              <line
+                x1="8"
+                y1="2"
+                x2="8"
+                y2="6"
+                stroke="#60A5FA"
+                stroke-width="2.5"
+              />
+              <line
+                x1="16"
+                y1="2"
+                x2="16"
+                y2="6"
+                stroke="#60A5FA"
+                stroke-width="2.5"
+              />
+              <!-- Horizontal accent divider inside calendar -->
+              <line
+                x1="3"
+                y1="9"
+                x2="21"
+                y2="9"
+                stroke="#E2E8F0"
+                stroke-width="1.5"
+              />
+              <!-- Checkmark Inside Calendar (Primary Blue) -->
+              <path
+                d="M9 14l2 2 4-4"
+                stroke="#2563EB"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>DayFlow</span>
+          </a>
+
+          <!-- Header Download Button -->
+          <a
+            href="https://github.com/udayxgoel/DayFlow/releases/download/v1.0.0/DayFlow.apk"
+            download="dayflow.apk"
+            class="btn btn-primary btn-sm apk-download-btn"
+            aria-label="Download DayFlow APK"
+          >
+            Download APK
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <!-- Hero Information Column -->
+          <div class="hero-content">
+            <div class="hero-tagline">AI-Powered Planning</div>
+            <h1>Plan your day with <span>AI</span></h1>
+            <p class="hero-desc">
+              DayFlow turns your tasks, priorities, and available hours into a
+              clear, realistic daily schedule. Say goodbye to overwhelming to-do
+              lists and hello to an optimized flow.
+            </p>
+
+            <div class="hero-cta">
+              <a
+                href="https://github.com/udayxgoel/DayFlow/releases/download/v1.0.0/DayFlow.apk"
+                download="dayflow.apk"
+                class="btn btn-primary btn-lg apk-download-btn"
+                aria-label="Download DayFlow APK installer file"
+              >
+                Download APK
+              </a>
+              <span class="hero-cta-meta"
+                >Android APK &bull; Free download</span
+              >
+            </div>
+          </div>
+
+          <!-- Phone Mockup Column -->
+          <div class="mockup-container">
+            <div class="mockup-bg-glow"></div>
+
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <!-- Physical Island -->
+                <div class="phone-island"></div>
+
+                <!-- Status Bar -->
+                <div class="phone-status-bar">
+                  <span class="phone-time">09:41</span>
+                  <div class="phone-status-icons">
+                    <!-- Wifi Icon -->
+                    <svg
+                      width="12"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path d="M12 21l-12-12c5-5 19-5 24 0z" />
+                    </svg>
+                    <!-- Cellular Icon -->
+                    <svg
+                      width="12"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path d="M2 22h20v-20z" />
+                    </svg>
+                    <!-- Battery Icon -->
+                    <svg
+                      width="16"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <rect x="2" y="7" width="16" height="10" rx="2" />
+                      <line x1="20" y1="11" x2="20" y2="13" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- App Header -->
+                <div class="phone-app-header">
+                  <div class="phone-app-brand">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        x="3"
+                        y="5"
+                        width="18"
+                        height="15"
+                        rx="2"
+                        ry="2"
+                        stroke="#2563EB"
+                        stroke-width="2"
+                        fill="none"
+                      />
+                      <line
+                        x1="8"
+                        y1="2"
+                        x2="8"
+                        y2="6"
+                        stroke="#60A5FA"
+                        stroke-width="2.5"
+                      />
+                      <line
+                        x1="16"
+                        y1="2"
+                        x2="16"
+                        y2="6"
+                        stroke="#60A5FA"
+                        stroke-width="2.5"
+                      />
+                      <line
+                        x1="3"
+                        y1="9"
+                        x2="21"
+                        y2="9"
+                        stroke="#E2E8F0"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M9 14l2 2 4-4"
+                        stroke="#2563EB"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span>DayFlow</span>
+                  </div>
+                  <div class="efficiency-card">
+                    <span>Beta v1.0</span>
+                  </div>
+                </div>
+
+                <!-- Content Wrapper -->
+                <div class="phone-content-wrapper">
+                  <!-- View 1: Tasks Selection (Active initially) -->
+                  <div class="phone-screen-view active" id="view-tasks">
+                    <h2 class="phone-tasks-title">Daily Input</h2>
+                    <p class="phone-subtitle">
+                      Set hours and select active tasks to schedule.
+                    </p>
+
+                    <!-- Set Hours Slider -->
+                    <div class="phone-slider-container">
+                      <div class="phone-slider-header">
+                        <span>Available Time</span>
+                        <span class="phone-slider-val">7.5 Hours</span>
+                      </div>
+                      <div class="phone-mock-slider">
+                        <div class="phone-mock-slider-progress"></div>
+                        <div class="phone-mock-slider-thumb"></div>
+                      </div>
+                    </div>
+
+                    <!-- Tasks checklist -->
+                    <div class="phone-tasks-list">
+                      <!-- Task 1 -->
+                      <div class="phone-task-item">
+                        <div class="phone-task-info">
+                          <div class="phone-task-checkbox">
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                            >
+                              <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                          </div>
+                          <div>
+                            <div class="phone-task-name">Morning Run</div>
+                            <div class="phone-task-duration">1.0 hr</div>
+                          </div>
+                        </div>
+                        <span class="phone-priority-badge priority-high"
+                          >High</span
+                        >
+                      </div>
+
+                      <!-- Task 2 -->
+                      <div class="phone-task-item">
+                        <div class="phone-task-info">
+                          <div class="phone-task-checkbox">
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                            >
+                              <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                          </div>
+                          <div>
+                            <div class="phone-task-name">Client Pitch</div>
+                            <div class="phone-task-duration">2.0 hrs</div>
+                          </div>
+                        </div>
+                        <span class="phone-priority-badge priority-critical"
+                          >Critical</span
+                        >
+                      </div>
+
+                      <!-- Task 3 -->
+                      <div class="phone-task-item">
+                        <div class="phone-task-info">
+                          <div class="phone-task-checkbox">
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                            >
+                              <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                          </div>
+                          <div>
+                            <div class="phone-task-name">Client Sync</div>
+                            <div class="phone-task-duration">1.5 hrs</div>
+                          </div>
+                        </div>
+                        <span class="phone-priority-badge priority-high"
+                          >High</span
+                        >
+                      </div>
+
+                      <!-- Task 4 -->
+                      <div class="phone-task-item">
+                        <div class="phone-task-info">
+                          <div class="phone-task-checkbox">
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                            >
+                              <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                          </div>
+                          <div>
+                            <div class="phone-task-name">Inbox Zero</div>
+                            <div class="phone-task-duration">0.5 hr</div>
+                          </div>
+                        </div>
+                        <span class="phone-priority-badge priority-low"
+                          >Low</span
+                        >
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="phone-action-btn"
+                      id="generate-schedule-trigger"
+                      aria-label="Generate schedule using AI"
+                    >
+                      <!-- Magic sparkle icon -->
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                      >
+                        <path
+                          d="M12 2l2.4 4.8 5.3.8-3.9 3.8.9 5.3-4.7-2.5-4.7 2.5.9-5.3-3.9-3.8 5.3-.8z"
+                        />
+                      </svg>
+                      Generate Schedule
+                    </button>
+                  </div>
+
+                  <!-- View 2: Loading State (Hidden) -->
+                  <div class="phone-screen-view loading-view" id="view-loading">
+                    <div class="ai-sparkle-loader">
+                      <svg class="sparkle-icon" viewBox="0 0 24 24">
+                        <path
+                          d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"
+                        />
+                      </svg>
+                      <div class="loader-ring"></div>
+                    </div>
+                    <div class="loading-text">Optimizing Flow...</div>
+                    <p class="phone-subtitle">AI is structuring your day</p>
+                  </div>
+
+                  <!-- View 3: AI Generated Schedule (Hidden) -->
+                  <div
+                    class="phone-screen-view schedule-view"
+                    id="view-schedule"
+                  >
+                    <div class="phone-schedule-header">
+                      <h2 class="phone-tasks-title">AI Schedule</h2>
+                      <div class="efficiency-card">
+                        <svg
+                          width="10"
+                          height="10"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="3"
+                        >
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <span>100% Scheduled</span>
+                      </div>
+                    </div>
+                    <p class="phone-subtitle">
+                      Calculated based on your circadian peak.
+                    </p>
+
+                    <!-- Timeline -->
+                    <div class="phone-schedule-timeline">
+                      <!-- Slot 1 -->
+                      <div class="timeline-slot">
+                        <div class="timeline-time">08:00 AM</div>
+                        <div class="timeline-card warning">
+                          <div class="timeline-task-name">Morning Run</div>
+                          <div class="timeline-task-meta">
+                            <span>08:00 - 09:00</span>
+                            <span>High</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Slot 2 -->
+                      <div class="timeline-slot">
+                        <div class="timeline-time">10:00 AM</div>
+                        <div class="timeline-card critical">
+                          <div class="timeline-task-name">Client Pitch</div>
+                          <div class="timeline-task-meta">
+                            <span>10:00 - 12:00</span>
+                            <span>Critical focus block</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Slot 3 -->
+                      <div class="timeline-slot">
+                        <div class="timeline-time">01:30 PM</div>
+                        <div class="timeline-card warning">
+                          <div class="timeline-task-name">Client Sync</div>
+                          <div class="timeline-task-meta">
+                            <span>01:30 - 03:00</span>
+                            <span>High</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Slot 4 -->
+                      <div class="timeline-slot">
+                        <div class="timeline-time">04:00 PM</div>
+                        <div class="timeline-card success">
+                          <div class="timeline-task-name">Inbox Zero</div>
+                          <div class="timeline-task-meta">
+                            <span>04:00 - 04:30</span>
+                            <span>Low energy task</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="phone-action-btn"
+                      id="reset-mockup-trigger"
+                      aria-label="Reset simulation and modify tasks"
+                    >
+                      Modify Tasks
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Section -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="features-header text-center">
+            <h2>Everything you need for a structured day</h2>
+            <p>
+              DayFlow cuts through the clutter to focus on what matters: your
+              time and priority.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <!-- Card 1 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <!-- AI sparkling icon -->
+                <svg
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9.813 15.904L9 21L7.188 15.904L2 15L7.188 14.096L9 9L9.813 14.096L15 15L9.813 15.904Z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19.071 4.929a10 10 0 00-14.142 0M19.071 4.929l-3.536 3.536"
+                  />
+                </svg>
+              </div>
+              <h3>AI Schedule Generation</h3>
+              <p>
+                Runs your daily tasks through AI to fit them into your custom
+                time windows optimally.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <!-- Priorities list icon -->
+                <svg
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M3 4h18M3 10h18M3 16h18M3 22h18"
+                  />
+                </svg>
+              </div>
+              <h3>Task Priorities</h3>
+              <p>
+                Categorize tasks as Critical, High, or Low priority. DayFlow
+                schedules high-focus blocks when you are most fresh.
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <!-- Progress Tracking Check icon -->
+                <svg
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+              </div>
+              <h3>Progress Tracking</h3>
+              <p>
+                Follow along with real-time progress. Check off tasks to
+                visually update your remaining focus hours.
+              </p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <!-- Save folder/archive icon -->
+                <svg
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M8 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-2m-4-1v8m0 0l3-3m-3 3L9 8"
+                  />
+                </svg>
+              </div>
+              <h3>Saved Daily Plans</h3>
+              <p>
+                Archive and review past schedules. Reuse successful templates
+                with a single click to repeat high-efficiency days.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it Works Section -->
+      <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+          <div class="features-header text-center">
+            <h2>Organized in minutes</h2>
+            <p>
+              A simple three-step setup to completely automate your scheduling
+              struggles.
+            </p>
+          </div>
+
+          <div class="how-steps-grid">
+            <!-- Step 1 -->
+            <div class="how-step">
+              <div class="how-step-num">1</div>
+              <h3>Add your tasks</h3>
+              <p>
+                List everything you need to do today, from deep-focus coding to
+                simple email cleanups.
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="how-step">
+              <div class="how-step-num">2</div>
+              <h3>Set available hours</h3>
+              <p>
+                Specify when you plan to start working and when you want to
+                finish. No overtime scheduled.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="how-step">
+              <div class="how-step-num">3</div>
+              <h3>Generate your plan</h3>
+              <p>
+                DayFlow splits your tasks into optimized blocks, leaving
+                breathing room for lunch and breaks.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download CTA Section -->
+      <section class="section download-section" id="download">
+        <div class="container">
+          <div class="download-card">
+            <h2>Get started with DayFlow</h2>
+            <p>
+              Take control of your day. Download the Android APK installer
+              directly and let AI handle the structure.
+            </p>
+
+            <div class="download-actions">
+              <a
+                href="https://github.com/udayxgoel/DayFlow/releases/download/v1.0.0/DayFlow.apk"
+                download="dayflow.apk"
+                class="btn btn-primary btn-lg apk-download-btn"
+                aria-label="Download DayFlow APK file"
+              >
+                Download APK
+              </a>
+            </div>
+
+            <p class="download-notice">
+              * <strong>Note:</strong> After downloading, allow installation
+              from your browser if prompted. DayFlow requires Android 8.0 or
+              higher.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect
+                  x="3"
+                  y="5"
+                  width="18"
+                  height="15"
+                  rx="2"
+                  ry="2"
+                  stroke="#2563EB"
+                  stroke-width="2"
+                  fill="none"
+                />
+                <line
+                  x1="8"
+                  y1="2"
+                  x2="8"
+                  y2="6"
+                  stroke="#60A5FA"
+                  stroke-width="2.5"
+                />
+                <line
+                  x1="16"
+                  y1="2"
+                  x2="16"
+                  y2="6"
+                  stroke="#60A5FA"
+                  stroke-width="2.5"
+                />
+                <line
+                  x1="3"
+                  y1="9"
+                  x2="21"
+                  y2="9"
+                  stroke="#E2E8F0"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M9 14l2 2 4-4"
+                  stroke="#2563EB"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>DayFlow</span>
+            </div>
+            <p class="footer-desc">AI-powered daily planning for Android.</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-link-group">
+              <h4>App</h4>
+              <ul>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#download">Download APK</a></li>
+              </ul>
+            </div>
+            <div class="footer-link-group">
+              <h4>Legal</h4>
+              <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 DayFlow. All rights reserved.</span>
+          <span>Made with <span class="footer-heart">&#10084;</span></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
